@@ -1,12 +1,12 @@
 {
- "version": "1.2.0",
- "build": 5,
- "file": "Shulahause-1.2.0.apk",
- "size": 21086128,
- "sha256": "1a3724857bd86dbc5b9f36817ecca5b55b6a8dddf249ffad7fa575774c58b894",
+ "version": "1.3.0",
+ "build": 6,
+ "file": "Shulahause-1.3.0.apk",
+ "size": 21348688,
+ "sha256": "4c17283b9e6ba8419483d2e3f3b3d6d2938510cd15fb94a629b0be9b175a808e",
  "notes": {
-  "ar": "ربط ضوء جديد يومض مباشرة عبر الواي فاي من التطبيق، دون تطبيق آخر. صفحة إضافة أوضح.",
-  "en": "Connects a new blinking light by Wi-Fi from the app itself. Clearer add page.",
-  "de": "Verbindet ein neues blinkendes Licht direkt per WLAN aus der App. Klarere Seite zum Hinzufügen."
+  "ar": "البحث عن الضوء الجديد يعرض الضوء الوامض وحده ويعرّف نوعه. صفحة «المظهر»: شكل الأزرار وحجمها وتيمات وألوان وخلفية. وقفل الباب LA-01 عبر البلوتوث بتأكيد بصمتك.",
+  "en": "Finding a new light shows only the blinking one and tells its kind. Appearance page: button shape, size, themes, colours, background. Door lock LA-01 over Bluetooth, confirmed by your fingerprint.",
+  "de": "Die Suche zeigt nur das blinkende neue Licht und nennt seine Art. Seite Aussehen: Tastenform, Größe, Farbwelten, Farben, Hintergrund. Türschloss LA-01 per Bluetooth, bestätigt mit deinem Fingerabdruck."
  }
 }
