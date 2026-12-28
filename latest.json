@@ -1,12 +1,12 @@
 {
- "version": "1.3.0",
- "build": 6,
- "file": "Shulahause-1.3.0.apk",
- "size": 21348688,
- "sha256": "4c17283b9e6ba8419483d2e3f3b3d6d2938510cd15fb94a629b0be9b175a808e",
+ "version": "1.4.0",
+ "build": 7,
+ "file": "Shulahause-1.4.0.apk",
+ "size": 21677899,
+ "sha256": "775ef4446086e22907bbc1bf9c7d09a852f4cbf7d2263d209a19d9b7e288fa72",
  "notes": {
-  "ar": "البحث عن الضوء الجديد يعرض الضوء الوامض وحده ويعرّف نوعه. صفحة «المظهر»: شكل الأزرار وحجمها وتيمات وألوان وخلفية. وقفل الباب LA-01 عبر البلوتوث بتأكيد بصمتك.",
-  "en": "Finding a new light shows only the blinking one and tells its kind. Appearance page: button shape, size, themes, colours, background. Door lock LA-01 over Bluetooth, confirmed by your fingerprint.",
-  "de": "Die Suche zeigt nur das blinkende neue Licht und nennt seine Art. Seite Aussehen: Tastenform, Größe, Farbwelten, Farben, Hintergrund. Türschloss LA-01 per Bluetooth, bestätigt mit deinem Fingerabdruck."
+  "ar": "ماركات جديدة تُربط مباشرة: تلفزيونات LG وSony وPhilips وTCL وXiaomi وRoku، وسماعات Sonos وGoogle، وأجهزة IKEA وFRITZ! وTP-Link Tapo وTwinkly وElgato، وكل ما في Home Assistant. والبحث عن الضوء الوامض يشمل الواي فاي أيضاً.",
+  "en": "New makes connect directly: LG, Sony, Philips, TCL, Xiaomi and Roku TVs, Sonos and Google speakers, IKEA, FRITZ!, TP-Link Tapo, Twinkly, Elgato, and everything in Home Assistant. The search for a blinking light covers Wi-Fi too.",
+  "de": "Neue Marken direkt verbunden: Fernseher von LG, Sony, Philips, TCL, Xiaomi und Roku, Lautsprecher von Sonos und Google, IKEA, FRITZ!, TP-Link Tapo, Twinkly, Elgato und alles aus Home Assistant. Die Suche nach dem blinkenden Licht umfasst auch WLAN."
  }
 }
