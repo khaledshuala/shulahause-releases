@@ -1,12 +1,12 @@
 {
- "version": "1.1.2",
- "build": 4,
- "file": "Shulahause-1.1.2.apk",
- "size": 21003972,
- "sha256": "fb5323ee5fdfe3c98d4002497137fe5191efc7c05d252b0a304d862be85306e6",
+ "version": "1.2.0",
+ "build": 5,
+ "file": "Shulahause-1.2.0.apk",
+ "size": 21086128,
+ "sha256": "1a3724857bd86dbc5b9f36817ecca5b55b6a8dddf249ffad7fa575774c58b894",
  "notes": {
-  "ar": "إحضار كل أضواء Alexa، حتى التي لا ترد، وإضافتها تلقائيًا بعد تسجيل الدخول. تقرير فحص للأجهزة الناقصة.",
-  "en": "Brings in every Alexa light, also silent ones, right after sign-in. Check report for missing devices.",
-  "de": "Holt alle Alexa-Lampen direkt nach der Anmeldung, auch stumme. Prüfbericht für fehlende Geräte."
+  "ar": "ربط ضوء جديد يومض مباشرة عبر الواي فاي من التطبيق، دون تطبيق آخر. صفحة إضافة أوضح.",
+  "en": "Connects a new blinking light by Wi-Fi from the app itself. Clearer add page.",
+  "de": "Verbindet ein neues blinkendes Licht direkt per WLAN aus der App. Klarere Seite zum Hinzufügen."
  }
 }
