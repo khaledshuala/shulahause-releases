@@ -1,0 +1,12 @@
+{
+ "version": "1.1.1",
+ "build": 3,
+ "file": "Shulahause-1.1.1.apk",
+ "size": 20938348,
+ "sha256": "aef49536dc7e95e791eafb20c074f46227ec7fcb075ca5ef9218eb47d800eb67",
+ "notes": {
+  "ar": "زر التحديث داخل التطبيق.",
+  "en": "Update button inside the app.",
+  "de": "Update-Knopf in der App."
+ }
+}
